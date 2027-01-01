@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workflowguard"
+version = "0.1.0"
+description = "Read-only review of selected GitHub Actions workflow configurations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "YEIM BORA"}]
+dependencies = ["PyYAML>=6.0.2,<7"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Environment :: Console"]
+
+[project.urls]
+Repository = "https://github.com/borayeim-blip/workflowguard"
+
+[project.scripts]
+workflowguard = "workflowguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
